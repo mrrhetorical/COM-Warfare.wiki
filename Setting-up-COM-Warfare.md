@@ -5,7 +5,12 @@ COM-Warfare requires that at least a few things are set up before it can be play
 * At least one **primary** and one **secondary** weapon. It is recommended to also have at least one lethal and tactical grenade. See: [creating a gun](#creating-a-gun), [creating a grenade](#creating-a-grenade)
 
 ## Game mode specific requirements
-Some gamemodes require 
+Some game modes require more or less things to be functional than others. They are listed below.
+### Team Deathmatch, Kill Confirmed, Arcade, Infected, and Search & Destroy
+For Team Deathmatch (TDM), Kill Confirmed (KC), Arcade (RSB), Infected (INFECT), and Search & Rescue (RESCUE), you will need to set at least **one red spawn point** and **one blue spawn point**. It is recommended, however, to have at least half of the amount of maximum total players per game set per team set by the config.
+
+### Free-for-All
+Free-for-All (FFA) requires that you have **at least as many spawn points for the pink team as the amount of `players.max` as set by the config**.
 
 
 ## Setting the lobby
