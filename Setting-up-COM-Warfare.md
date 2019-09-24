@@ -20,4 +20,5 @@ To create a flag for use in the game mode Domination, assuming you already have 
 ## Creating a gun
 1. To create a gun, first create it with your gun plugin you are using.
     1. If you are plan to play one in the chamber, make sure that you create a separate gun for the mode that uses ammo directly from inventory, rather than using abstracted ammo.
+2. Secondly, you will use the command `/cod createGun (Gun Name) [Primary/Secondary] [level/credits/both] (Ammo Amount) (Gun Material) (Ammo Material) (Level Unlock) (Cost)`. This is a bit of a hefty command, and will be supplemented with an easier to use gun creation GUI in a future update.
 
