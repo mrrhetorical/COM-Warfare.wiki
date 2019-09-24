@@ -32,3 +32,5 @@ To create a flag for use in the game mode Domination, assuming you already have 
         * (Optional) This can be combined with a data value / damage value by putting a colon (':') without a space after the material name and the data value after. Example: `iron_axe:40` would be an iron axe with a data value of 40.
     6. `Ammo Material` is the ammo material of the weapon that will be used. This uses the Material enum (not case sensitive) found on the spigot documentation found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).
         * (Optional) This can be combined with a data value / damage value by putting a colon (':') without a space after the material name and the data value after. Example: `clay_ball:12` would be a clay ball with a data value of 12.
+    7. `Level Unlock` is the level required to unlock the weapon if the unlock type is either of type `level` or `both`. If the unlock type is set to `credits`, leave this value at `0`.
+    8. `Cost` is the amount (in credits) required to purchase the unlock type is either of type `credits` or `both`. If the unlock type is set to `level`, leave this value at `0`.
