@@ -1,4 +1,4 @@
-## Requirements
+## Match Requirements
 COM-Warfare requires that at least a few things are set up before it can be played. These things include:
 * A set lobby location. See: [setting the lobby](#setting-the-lobby)
 * At least one **map**, or at least **2 maps** for every game instance you plan to run concurrently on the same server. See: [creating an arena](#creating-an-arena)
