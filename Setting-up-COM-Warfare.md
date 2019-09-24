@@ -20,5 +20,10 @@ To create a flag for use in the game mode Domination, assuming you already have 
 ## Creating a gun
 1. To create a gun, first create it with your gun plugin you are using.
     1. If you are plan to play one in the chamber, make sure that you create a separate gun for the mode that uses ammo directly from inventory, rather than using abstracted ammo.
-2. Secondly, you will use the command `/cod createGun (Gun Name) [Primary/Secondary] [level/credits/both] (Ammo Amount) (Gun Material) (Ammo Material) (Level Unlock) (Cost)`. This is a bit of a hefty command, and will be supplemented with an easier to use gun creation GUI in a future update.
-
+2. Secondly, you will use the command `/cod createGun (Gun Name) [Primary/Secondary] [level/credits/both] (Ammo Amount) (Gun Material) (Ammo Material) (Level Unlock) (Cost)`. This is a bit of a hefty command, and will be supplemented with an easier to use gun creation GUI in a future update. Let's break down the different arguments in this command.
+    1. The `Gun Name` argument is simply the name of a gun.
+    2. The parameter `Primary/Secondary` determines whether the weapon will be used in the primary gun slot or secondary gun slot in players' loadouts.
+    3. `level/credits/both` describes the method players will use to unlock the gun.
+        * With an unlock type of `level`, players will immediately unlock the gun for use in create-a-class as soon as they reach the level specified in a later argument.
+        * If the unlock type is `credits`, the player will be required to purchase the gun from the shop using the amount of credits specified in a later argument.
+        * If the unlock type is `both`, the player will be required to purchase the gun from the shop using the amount of credits specified in a later argument only _after_ first reaching the level specified in a later argument.
