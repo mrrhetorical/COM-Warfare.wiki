@@ -9,3 +9,7 @@
     * [Gun Game](#gun-game)
 3. [Setting the lobby](#setting-the-lobby)
 4. [Creating an arena](#creating-an-arena)
+5. [Setting flags](#setting-flags)
+    * [Hardpoint](#hardpoint-1)
+    * [Capture the Flag](#capture-the-flag-1)
+    * [Domination](#domination-1)
