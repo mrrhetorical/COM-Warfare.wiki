@@ -1,5 +1,5 @@
 1. [Installing COM-Warfare](https://github.com/mrrhetorical/COM-Warfare/wiki/Installing-COM-Warfare#installing-com-warfare)
-2. [Requirements](https://github.com/mrrhetorical/COM-Warfare/wiki/Setting-up-COM-Warfare#requirements)
+2. [Match Requirements](https://github.com/mrrhetorical/COM-Warfare/wiki/Setting-up-COM-Warfare#match-requirements)
 3. [Game mode specific requirements](https://github.com/mrrhetorical/COM-Warfare/wiki/Setting-up-COM-Warfare#game-mode-specific-requirements)
     * [Team Deathmatch, Kill Confirmed, Arcade, Infected, and Search & Destroy](https://github.com/mrrhetorical/COM-Warfare/wiki/Setting-up-COM-Warfare#team-deathmatch-kill-confirmed-arcade-infected-and-search--destroy)
     * [Free-for-All](https://github.com/mrrhetorical/COM-Warfare/wiki/Setting-up-COM-Warfare#free-for-all)
