@@ -34,3 +34,10 @@ To create a flag for use in the game mode Domination, assuming you already have 
         * (Optional) This can be combined with a data value / damage value by putting a colon (':') without a space after the material name and the data value after. Example: `clay_ball:12` would be a clay ball with a data value of 12.
     7. `Level Unlock` is the level required to unlock the weapon if the unlock type is either of type `level` or `both`. If the unlock type is set to `credits`, leave this value at `0`.
     8. `Cost` is the amount (in credits) required to purchase the unlock type is either of type `credits` or `both`. If the unlock type is set to `level`, leave this value at `0`.
+
+## Creating a grenade
+1. To create a gun, first create it with your gun plugin you are using.
+2. Secondly, you will use the command `/cod createWeapon (Grenade Name) [Lethal/Tactical] [level/credits/both] (Grenade Material) (Level Unlock) (Cost)`. This is a bit of a hefty command, and will be supplemented with an easier to use gun creation GUI in a future update. Let's break down the different arguments in this command.
+    1. `Grenade Name` is the name of the grenade.
+    2. The parameter `Lethal/Tactical` determines whether the weapon will be used in the lethal or tactical grenade slot in players' loadouts. To determine what slot a grenade should go in, if it is less than lethal, such as flashbangs, smoke grenades, etc., it will be best to put that in the tactical slot, and leave the lethal slot for grenades, explosives, etc.
+    3. `level/credits/both` Is the same as it is for guns. See 
