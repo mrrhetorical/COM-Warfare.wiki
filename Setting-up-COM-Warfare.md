@@ -1,3 +1,13 @@
+## Requirements
+COM-Warfare requires that at least a few things are set up before it can be played. These things include:
+* A set lobby location. See: (setting the lobby)[#setting-the-lobby]
+* At least one **map**, or at least **2 maps** for every game instance you plan to run concurrently on the same server. See: (creating an arena)[#creating-an-arena]
+* At least one **primary** and one **secondary** weapon. It is recommended to also have at least one lethal and tactical grenade. See: (creating a gun)[#creating-a-gun], (creating a grenade)[#creating-a-grenade]
+
+## Game mode specific requirements
+Some gamemodes require 
+
+
 ## Setting the lobby
 The lobby is the location in COM-Warfare where players will be sent between games to wait for matches to start. The lobby location is needed to play COM-Warfare. To set the lobby, use the command `/cod set lobby`. Using the command will set the lobby location to your current location.
 
