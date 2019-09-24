@@ -1,4 +1,5 @@
-```# Contents
+# Contents
+```
 #Prefix: The prefix for the plugin to use {PREMIUM-ONLY}
 prefix: '&l&f[&cCOM&f]&r'
 #Auto download dependencies: Automatically download all required dependencies if this plugin cannot find them on the
