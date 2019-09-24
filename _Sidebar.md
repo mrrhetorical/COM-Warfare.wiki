@@ -18,4 +18,5 @@
 8. [Creating a grenade](https://github.com/mrrhetorical/COM-Warfare/wiki/Setting-up-COM-Warfare#creating-a-grenade)
 
 [Default Config](https://github.com/mrrhetorical/COM-Warfare/wiki/Default-Config#contents)
+
 [Permissions](https://github.com/mrrhetorical/COM-Warfare/wiki/Permissions#permissions)
