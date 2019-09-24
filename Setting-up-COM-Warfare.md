@@ -40,4 +40,4 @@ To create a flag for use in the game mode Domination, assuming you already have 
 2. Secondly, you will use the command `/cod createWeapon (Grenade Name) [Lethal/Tactical] [level/credits/both] (Grenade Material) (Level Unlock) (Cost)`. This is a bit of a hefty command, and will be supplemented with an easier to use gun creation GUI in a future update. Let's break down the different arguments in this command.
     1. `Grenade Name` is the name of the grenade.
     2. The parameter `Lethal/Tactical` determines whether the weapon will be used in the lethal or tactical grenade slot in players' loadouts. To determine what slot a grenade should go in, if it is less than lethal, such as flashbangs, smoke grenades, etc., it will be best to put that in the tactical slot, and leave the lethal slot for grenades, explosives, etc.
-    3. `level/credits/both` Is the same as it is for guns. See 
+    3. `level/credits/both` Is the same as it is for guns. See what it means [here](#creating-a-gun)
