@@ -6,12 +6,18 @@ COM-Warfare requires that at least a few things are set up before it can be play
 
 ## Game mode specific requirements
 Some game modes require more or less things to be functional than others. They are listed below.
+
 ### Team Deathmatch, Kill Confirmed, Arcade, Infected, and Search & Destroy
 For Team Deathmatch (TDM), Kill Confirmed (KC), Arcade (RSB), Infected (INFECT), and Search & Rescue (RESCUE), you will need to set at least **one red spawn point** and **one blue spawn point**. It is recommended, however, to have at least half of the amount of maximum total players per game set per team set by the config.
 
 ### Free-for-All
 Free-for-All (FFA) requires that you have **at least as many spawn points for the pink team as the amount of `players.max` as set by the config**.
 
+### One in the Chamber
+One in the Chamber (OITC) requires that you have at least as many spawn points for the pink team as the amount of `players.max` as set by the config, as well as *having a gun for OITC set by the `/cod add` command**. The command is as follows: `/cod add oitc (gun name)`, where the `gun name` is the name of the gun as you have it added to COM-Warfare.
+
+### Gun Game
+Gun Game (GUN) requires that you have at least as many spawn points for the pink team as the amount of `players.max` as set by the config, as well as *having at least 3 guns added to the tree by the `/cod add` command**. The command is as follows: `/cod add gun (gun name)`, where the `gun name` is the name of the gun as you have it added to COM-Warfare.
 
 ## Setting the lobby
 The lobby is the location in COM-Warfare where players will be sent between games to wait for matches to start. The lobby location is needed to play COM-Warfare. To set the lobby, use the command `/cod set lobby`. Using the command will set the lobby location to your current location.
