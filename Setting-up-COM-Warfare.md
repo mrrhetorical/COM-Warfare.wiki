@@ -1,5 +1,8 @@
+## Setting the lobby
+The lobby is the location in COM-Warfare where players will be sent between games to wait for matches to start. The lobby location is needed to play COM-Warfare. To set the lobby, use the command `/cod set lobby`. Using the command will set the lobby location to your current location.
+
 ## Creating an arena
-The first step in properly setting up COM-Warfare is to create an arena. You can do so by doing the following:
+The second step in properly setting up COM-Warfare is to create an arena. You can do so by doing the following:
 1. Create an arena using the command `/cod createMap (arenaNameWithNoSpaces)`. Make sure that you do not have any other arenas with this name, as it should be unique. An error message will be relayed if you attempt to create a map with a name that's already in use. During any point in the map creation process, you may type `/cod listMaps` to show a list of arenas, which includes a map state. If the map state is `UNFINISHED`, you will need to set up the map to be played with at least one game mode.
 2. The next step in creating an arena is to set spawns. Depending on which modes you want to be play on the map, you will have to set up spawns in different ways. If you want to set up maps for team game modes, (Team Deathmatch, Kill Confirmed, Domination, etc.) skip to step 2B. If you want to set up maps for use in Free-for-all based modes, continue to step 2A.
 2A. To create spawns for Free-for-all based modes (Free for all, One in the chamber, Gun Game) use the command `/cod set spawn (arena name) pink`. In order for free-for-all modes to be playable in an arena, you will need at **minimum** an amount of spawns equal to the `players.max` config value.
