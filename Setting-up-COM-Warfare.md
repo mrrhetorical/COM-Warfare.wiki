@@ -51,7 +51,7 @@ To create a flag for use in the game mode Domination, assuming you already have 
 1. To create a gun, first create it with your gun plugin you are using.
     1. If you are plan to play one in the chamber, make sure that you create a separate gun for the mode that uses ammo directly from inventory, rather than using abstracted ammo.
 2. Secondly, you will use the command `/cod createGun (Gun Name) [Primary/Secondary] [level/credits/both] (Ammo Amount) (Gun Material) (Ammo Material) (Level Unlock) (Cost)`. This is a bit of a hefty command, and will be supplemented with an easier to use gun creation GUI in a future update. Let's break down the different arguments in this command.
-    1. The `Gun Name` argument is simply the name of a gun.
+    1. The `Gun Name` argument is simply the name of a gun. If the gun is created using CrackShot or QualityArmory, use the exact CaSe SeNSiTiVe name that said gun has in your gun plugin.
     2. The parameter `Primary/Secondary` determines whether the weapon will be used in the primary gun slot or secondary gun slot in players' loadouts.
     3. `level/credits/both` describes the method players will use to unlock the gun.
         * With an unlock type of `level`, players will immediately unlock the gun for use in create-a-class as soon as they reach the level specified in a later argument.
@@ -68,7 +68,7 @@ To create a flag for use in the game mode Domination, assuming you already have 
 ## Creating a grenade
 1. To create a gun, first create it with your gun plugin you are using.
 2. Secondly, you will use the command `/cod createWeapon (Grenade Name) [Lethal/Tactical] [level/credits/both] (Grenade Material) (Level Unlock) (Cost)`. This is a bit of a hefty command, and will be supplemented with an easier to use gun creation GUI in a future update. Let's break down the different arguments in this command.
-    1. `Grenade Name` is the name of the grenade.
+    1. `Grenade Name` is the name of the grenade. If the grenade is created using CrackShot or QualityArmory, use the exact CaSe SeNSiTiVe name that said gun has in your gun plugin.
     2. The parameter `Lethal/Tactical` determines whether the weapon will be used in the lethal or tactical grenade slot in players' loadouts. To determine what slot a grenade should go in, if it is less than lethal, such as flashbangs, smoke grenades, etc., it will be best to put that in the tactical slot, and leave the lethal slot for grenades, explosives, etc.
     3. `level/credits/both` Is the same for grenades as it is for guns. See what it does [here](#creating-a-gun).
     4. `Grenade Material` is the grenade material of the weapon that will be used. This uses the Material enum (not case sensitive) found on the spigot documentation found [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).
