@@ -13,11 +13,20 @@ For Team Deathmatch (TDM), Kill Confirmed (KC), Arcade (RSB), Infected (INFECT),
 ### Free-for-All
 Free-for-All (FFA) requires that you have **at least as many spawn points for the pink team as the amount of `players.max` as set by the config**.
 
+### Capture the Flag
+Capture the Flag (CTF) requires that you have at least one spawn point for the red and blue team, as well as having **both a red and blue flag set**. For command, see: [setting flags](#setting-flags)
+
+### Domination
+Domination (DOM) requires that you have at least one spawn point for the red and blue team, as well as having **Flags A, B, and C set**. For command, see: [setting flags](#setting-flags)
+
+### Hardpoint
+Hardpoint (HARDPOINT) requires that you have at least one spawn point for the red and blue team, as well as having **at least one hardpoint flag set**. For command, see: [setting flags](#setting-flags)
+
 ### One in the Chamber
-One in the Chamber (OITC) requires that you have at least as many spawn points for the pink team as the amount of `players.max` as set by the config, as well as *having a gun for OITC set by the `/cod add` command**. The command is as follows: `/cod add oitc (gun name)`, where the `gun name` is the name of the gun as you have it added to COM-Warfare.
+One in the Chamber (OITC) requires that you have at least as many spawn points for the pink team as the amount of `players.max` as set by the config, as well as *having a gun for OITC set by the `/cod add` command**. The command is as follows: `/cod add oitc (gun name)`, where the `gun name` is the name of the gun as you have it added to COM-Warfare. The `/cod add` command is global, rather than per-arena.
 
 ### Gun Game
-Gun Game (GUN) requires that you have at least as many spawn points for the pink team as the amount of `players.max` as set by the config, as well as *having at least 3 guns added to the tree by the `/cod add` command**. The command is as follows: `/cod add gun (gun name)`, where the `gun name` is the name of the gun as you have it added to COM-Warfare.
+Gun Game (GUN) requires that you have at least as many spawn points for the pink team as the amount of `players.max` as set by the config, as well as *having at least 3 guns added to the tree by the `/cod add` command**. The command is as follows: `/cod add gun (gun name)`, where the `gun name` is the name of the gun as you have it added to COM-Warfare. The `/cod add` command is global, rather than per-arena.
 
 ## Setting the lobby
 The lobby is the location in COM-Warfare where players will be sent between games to wait for matches to start. The lobby location is needed to play COM-Warfare. To set the lobby, use the command `/cod set lobby`. Using the command will set the lobby location to your current location.
