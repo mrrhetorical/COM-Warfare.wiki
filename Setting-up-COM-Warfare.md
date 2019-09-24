@@ -17,3 +17,7 @@ To create a flag for use in Capture the Flag, assuming you already have a map cr
 ### Domination
 To create a flag for use in the game mode Domination, assuming you already have a map created, you will use the command `/cod set flag (map name) [a/b/c]`, where the final argument you would put `a`, `b`, or `c`, to set either the Alpha, Bravo, or Charlie flag spawn point. There may only be one Alpha, Bravo, and Charlie flag spawn point per map. This will create the flag spawn point at your current location.
 
+## Creating a gun
+1. To create a gun, first create it with your gun plugin you are using.
+    1. If you are plan to play one in the chamber, make sure that you create a separate gun for the mode that uses ammo directly from inventory, rather than using abstracted ammo.
+
