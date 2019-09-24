@@ -4,3 +4,11 @@ The first step in properly setting up COM-Warfare is to create an arena. You can
 2. The next step in creating an arena is to set spawns. Depending on which modes you want to be play on the map, you will have to set up spawns in different ways. If you want to set up maps for team game modes, (Team Deathmatch, Kill Confirmed, Domination, etc.) skip to step 2B. If you want to set up maps for use in Free-for-all based modes, continue to step 2A.
 2A. To create spawns for Free-for-all based modes (Free for all, One in the chamber, Gun Game) use the command `/cod set spawn (arena name) pink`. In order for free-for-all modes to be playable in an arena, you will need at **minimum** an amount of spawns equal to the `players.max` config value.
 2B. To create spawns for team based modes (Team Deathmatch, Kill Confirmed, Domination, etc.) use the command `/cod set spawn (arena name) [red/blue]`. To set spawns for the red team, use `red` as the last parameter, and to set spawns for the blue team, use `blue` as the final argument.
+
+## Setting flags
+### Hardpoint
+To create a flag for use in the game mode Hardpoint, assuming you already have a map created, you will use the command `/cod set flag (map name) hardpoint`. This will create the flag spawn point at your current location. For hardpoint, it is recommended to create at least 5 distinct flag spawns per map, however, the mode will be playable with only one.
+### Capture the Flag
+To create a flag for use in Capture the Flag, assuming you already have a map created, you will use the command `/cod set flag (map name) [red/blue]`, where as the final argument you would put `red` if you wanted to set the red flag, and `blue` if you wanted to set the blue flag. There may only be one red or blue flag spawn point per map. This will create the flag spawn point at your current location.
+### Domination
+To create a flag for use in the game mode Domination, assuming you already have a map created, you will use the command `/cod set flag (map name) [a/b/c]`, where the final argument you would put `a`, `b`, or `c`, to set either the Alpha, Bravo, or Charlie flag spawn point. There may only be one Alpha, Bravo, and Charlie flag spawn point per map. This will create the flag spawn point at your current location.
