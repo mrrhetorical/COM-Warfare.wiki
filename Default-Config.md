@@ -21,10 +21,19 @@ Scoreboard:
   Header: 'COM-Warfare'
 #Lobby Time: The amount of time players should wait in the lobby before the match starts.
 lobbyTime: 70
+#LobbyServer: The name of the bungee lobby server to connect to when/if 'serverMode' is enabled. If disabled, use 'none'
+lobbyServer: 'none'
 #Players: the min and max amount of players allowed in a single game. Default range:  (2, 12) {PREMIUM-ONLY}
 players:
   min: 2
   max: 12
+
+#Spawn Protection: Should the player be temporarily invulnerable on spawning?
+spawnProtection:
+  enabled: true
+  #Duration (in seconds)
+  duration: 3
+
 #Game time: The amount of time (in seconds) players should spend inside of a match, separated by gamemode.
 gameTime:
   TDM: 600
@@ -36,8 +45,8 @@ gameTime:
   OITC: 300
   GUN: 600
   RESCUE: 120
-  DESTROY: 120
-  HARDPOINT: 600
+  HARDPOINT: 150
+  GUNFIGHT: 120
 #Default health: How much health should the player start with? (Default is 20 in Minecraft, but 100 can be used to make guns do more precise damage amounts.) Default: 20 {PREMIUM-ONLY}
 defaultHealth: 100
 #Max level: What is the maximum level that a player can reach before they stop to level up?
@@ -60,11 +69,14 @@ maxScore:
   INFECT: 120
   #OITC: The amount of lives in One in the Chamber
   OITC: 3
-  #DESTROY/RESCUE: The amount of rounds required to win.
-  DESTROY: 4
+  #GUNFIGHT/RESCUE: The amount of rounds required to win.
+  GUNFIGHT: 4
   RESCUE: 4
   #HARDPOINT: The amount of kills required while holding the point required to win.
   HARDPOINT: 75
+
+#Debug: Show debug messages in console
+debug: false
 
 #OITC Gun: The gun to be used in One In The Chamber.
 OITC_Gun: none
@@ -87,18 +99,53 @@ Rewards:
   Highest_KD: 'none'
   #When a player earns the highest score in a match.
   Highest_Score: 'none'
+#Menu item changes.
+menu:
+  createAClass: CHEST
+  shop: EMERALD
+  combatRecord: PAPER
+  challenges: GOLD_INGOT
+  killstreaks: DIAMOND
+  UAV: SHEARS
+  counterUAV: REDSTONE
+  VSAT: GOLD_NUGGET
+  dogs: BONE
+  nuke: TNT
+  airstrike: GLASS_BOTTLE
+  juggernautSuit: BREAD
+  matchBrowser: EMERALD
+  matchInfo: PAPER
+  leaderboard: PAPER
+  prestige: ANVIL
+  primaryShop: IRON_HOE
+  grenadeShop: SLIME_BALL
+  perkShop: APPLE
+  voteA: PAPER
+  voteB: PAPER
+  openMenu: ENDER_PEARL
+  assignmentKills: GOLD_INGOT
+  assignmentWin: ARROW
+  assignmentWinGameMode: GOLDEN_APPLE
+  assignmentPlayMode: PAPER
+  statKills: ARROW
+  statDeaths: REDSTONE
+  statKDR: GLASS_BOTTLE
 
 #Level Names: The names for each level that will be shown next to players' levels on the scoreboard and chat.
 LevelNames:
   1: 'PVT'
   2: 'PFC'
 
+killfeed:
+  # Show for all: Show all kills and deaths (not just own) in chat.
+  showForAll: true
+  # Use Boss Bar: Use the boss bar for showing kill feed.
+  useBossBar: true
 
 #Rank Tiers: The tiers at which players can receive different rewards. All players can get the default one. The permission for each tier are 'com.[tier]' Default: default rank {PREMIUM-ONLY}
 RankTiers:
-  0:
-    #The name of the tier.
-    name: 'default'
+  #The name of the tier
+  default:
     #The amounts for kill rewards.
     kill:
       #Amount of xp rewarded when a player kills another player.
@@ -107,9 +154,8 @@ RankTiers:
       credits: 1
     #Amount of credits rewarded when a player levels up.
     levelCredits: 0
-  1:
-    name: 'donator'
+  donator:
     kill:
-      xp: 100
-      credits: 1
-    levelCredits: 1```
+      xp: 200
+      credits: 5
+    levelCredits: 10```
