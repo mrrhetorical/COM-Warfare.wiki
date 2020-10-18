@@ -17,9 +17,9 @@
 7. [Creating a gun](https://github.com/mrrhetorical/COM-Warfare/wiki/Setting-up-COM-Warfare#creating-a-gun)
 8. [Creating a grenade](https://github.com/mrrhetorical/COM-Warfare/wiki/Setting-up-COM-Warfare#creating-a-grenade)
 9. [Using PlaceholderAPI](https://github.com/mrrhetorical/COM-Warfare/wiki/Using-PlaceholderAPI)
+10. [How to Use ItemBridge](https://github.com/mrrhetorical/COM-Warfare/wiki/How-to-use-ItemBridge)
 
 [Default Config](https://github.com/mrrhetorical/COM-Warfare/wiki/Default-Config#contents)
 
 [Permissions](https://github.com/mrrhetorical/COM-Warfare/wiki/Permissions#permissions)
 
-[How to Use ItemBridge](https://github.com/mrrhetorical/COM-Warfare/wiki/How-to-use-ItemBridge)
