@@ -21,3 +21,5 @@
 [Default Config](https://github.com/mrrhetorical/COM-Warfare/wiki/Default-Config#contents)
 
 [Permissions](https://github.com/mrrhetorical/COM-Warfare/wiki/Permissions#permissions)
+
+[How to Use ItemBridge](https://github.com/mrrhetorical/COM-Warfare/wiki/How-to-use-ItemBridge)
