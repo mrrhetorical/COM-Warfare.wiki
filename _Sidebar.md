@@ -16,6 +16,7 @@
     * [Domination](https://github.com/mrrhetorical/COM-Warfare/wiki/Setting-up-COM-Warfare#domination-1)
 7. [Creating a gun](https://github.com/mrrhetorical/COM-Warfare/wiki/Setting-up-COM-Warfare#creating-a-gun)
 8. [Creating a grenade](https://github.com/mrrhetorical/COM-Warfare/wiki/Setting-up-COM-Warfare#creating-a-grenade)
+9. [Using PlaceholderAPI](https://github.com/mrrhetorical/COM-Warfare/wiki/Using-PlaceholderAPI)
 
 [Default Config](https://github.com/mrrhetorical/COM-Warfare/wiki/Default-Config#contents)
 
