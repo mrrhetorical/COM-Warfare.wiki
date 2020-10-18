@@ -1,6 +1,6 @@
 ## Using COM-Warfare placeholders in other plugins
 
-Using COM-Warfare placeholders in other plugins is pretty simple. Make sure you have PlaceholderAPI installed, and that the plugin you want to use placeholders in supports it. Once you have verified those two things, you can use the placeholders below:
+Using COM-Warfare placeholders in other plugins is pretty simple. Make sure you have [PlaceholderAPI](https://www.spigotmc.org/resources/6245/) installed, and that the plugin you want to use placeholders in supports it. Once you have verified those two things, you can use the placeholders below:
 ```
 %cod_kills%           -  Total amount of kills player has.
 %cod_deaths%          -  Total amount of deaths player has.
